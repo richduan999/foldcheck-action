@@ -53,7 +53,7 @@ runs:
 
         REPORT_FILE="${RUNNER_TEMP}/foldcheck-report.md"
         set +e
-        npx --yes foldcheck@latest "${ARGS[@]}" > "$REPORT_FILE"
+        node "${GITHUB_ACTION_PATH}/bin/foldcheck.mjs" "${ARGS[@]}" > "$REPORT_FILE"
         EXIT_CODE=$?
         set -e
 
