@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: FoldCheck/foldcheck-action@v1
+      - uses: richduan999/foldcheck-action@v1
         with:
           target: ./dist/index.html
           device: iphone-duo
@@ -47,9 +47,9 @@ This action runs static/CSS viewport checks against simulated foldable dimension
 ## Related Links
 
 - Interactive 3D Simulator: https://foldcheck.com/
-- CLI Source & Docs: https://github.com/FoldCheck/foldcheck-cli · https://foldcheck.com/cli
+- CLI Source & Docs: https://github.com/richduan999/foldcheck-cli · https://foldcheck.com/cli
 - 12-Point Foldable QA Checklist: https://foldcheck.com/iphone-duo-website-checklist
-- Adaptive CSS SDK: https://github.com/FoldCheck/foldable-css-sdk · https://foldcheck.com/sdk
+- Adaptive CSS SDK: https://github.com/richduan999/foldable-css-sdk · https://foldcheck.com/sdk
 
 ## License
 
